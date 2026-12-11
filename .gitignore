@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Local vector store (rebuilt from your files)
+data/chroma_db/*
+!data/chroma_db/__init__.py
+
+# Streamlit uploads
+temp/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
